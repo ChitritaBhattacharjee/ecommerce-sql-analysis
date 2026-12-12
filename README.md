@@ -1,9 +1,5 @@
 # E-Commerce Sales & Customer Analytics — SQL Project
 
-![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Window%20Functions%20%7C%20CTEs-orange)
-![Level](https://img.shields.io/badge/Level-Intermediate%20to%20Advanced-blue)
-
 **Database:** `ecommerce_db` (MySQL 8.0+) · **Data:** 800 customers, 50 products, 6,000 orders, ~9,900 order lines (Jan 2023 – Dec 2024, synthetic)
 
 An end-to-end SQL project that takes a normalized 4-table e-commerce database from schema design through data cleaning, EDA and 20 business questions — including window functions, cohort retention, RFM segmentation and market-basket analysis.
