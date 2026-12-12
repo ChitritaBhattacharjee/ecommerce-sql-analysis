@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,2499,1555.99
+2,Smart Watch,Electronics,5999,2740.06
+3,Bluetooth Speaker,Electronics,1999,1047.99
+4,Power Bank 20000mAh,Electronics,1799,917.97
+5,Webcam HD,Electronics,2299,1491.7
+6,Mechanical Keyboard,Electronics,3499,2213.85
+7,Gaming Mouse,Electronics,1499,1035.64
+8,USB-C Hub,Electronics,1299,615.04
+9,Tablet 10in,Electronics,14999,8458.22
+10,LED Monitor 24in,Electronics,9999,4579.99
+11,Cotton T-Shirt,Fashion,499,254.01
+12,Denim Jeans,Fashion,1499,879.08
+13,Running Shoes,Fashion,2999,1371.04
+14,Hoodie,Fashion,1299,654.29
+15,Formal Shirt,Fashion,999,624.84
+16,Sneakers,Fashion,2499,1492.24
+17,Backpack,Fashion,1199,610.91
+18,Sunglasses,Fashion,799,486.67
+19,Leather Wallet,Fashion,699,467.31
+20,Winter Jacket,Fashion,3499,1580.69
+21,Non-stick Pan,Home & Kitchen,899,600.15
+22,Mixer Grinder,Home & Kitchen,3299,2106.4
+23,Air Fryer,Home & Kitchen,5499,2979.73
+24,Water Bottle,Home & Kitchen,399,196.3
+25,Bedsheet Set,Home & Kitchen,1299,920.27
+26,Dinner Set 24pc,Home & Kitchen,2199,1189.4
+27,Vacuum Flask,Home & Kitchen,749,355.81
+28,Electric Kettle,Home & Kitchen,1099,523.25
+29,Wall Clock,Home & Kitchen,599,406.62
+30,Storage Boxes,Home & Kitchen,499,305.89
+31,Face Wash,Beauty,249,166.31
+32,Moisturizer,Beauty,449,290.52
+33,Sunscreen SPF50,Beauty,549,326.54
+34,Hair Serum,Beauty,649,462.57
+35,Perfume 100ml,Beauty,1299,717.31
+36,Lipstick,Beauty,399,239.02
+37,Shampoo 500ml,Beauty,349,235.2
+38,Beard Trimmer,Beauty,1499,924.88
+39,Data Analysis with SQL,Books,599,408.91
+40,Python Crash Course,Books,699,423.51
+41,Atomic Habits,Books,449,287.47
+42,The Pragmatic Programmer,Books,899,415.67
+43,Statistics Made Easy,Books,549,280.83
+44,Deep Work,Books,399,210.73
+45,Yoga Mat,Sports,699,329.61
+46,Dumbbell Set 10kg,Sports,1999,1025.19
+47,Cricket Bat,Sports,2499,1192.7
+48,Football,Sports,799,419.52
+49,Skipping Rope,Sports,299,185.87
+50,Resistance Bands,Sports,499,273.7
